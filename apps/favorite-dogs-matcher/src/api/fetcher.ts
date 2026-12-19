@@ -5,12 +5,7 @@ import { RedirectType, redirect } from "next/navigation";
 export const BASE_URL = "https://frontend-take-home-service.fetch.com";
 
 export type FetcherPaths =
-  | "/auth/login"
-  | "/auth/logout"
-  | "/dogs/breeds"
-  | "/dogs/search"
-  | "/dogs/match"
-  | "/dogs";
+  "/auth/login" | "/auth/logout" | "/dogs/breeds" | "/dogs/search" | "/dogs/match" | "/dogs";
 
 export async function fetcher([path, queryParams, bodyParams]: [
   FetcherPaths,
